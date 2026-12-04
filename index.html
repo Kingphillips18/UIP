@@ -6,57 +6,57 @@
 <title>Historia Natural de la Enfermedad · UIP</title>
 <meta name="description" content="Proyecto educativo sobre la historia natural de enfermedades transmisibles. Universidad Interamericana de Panamá.">
 <style>
-:root{--bg:#050b1f;--bg2:#0a1a4a;--ink:#eaf0ff;--mut:#9fb0d8;--card:rgba(255,255,255,.06);--line:rgba(255,255,255,.12);--acc:#5aa2ff;--acc2:#7cf0d4;--r:20px}
+:root{--ink:#0f2747;--mut:#4d6385;--card:rgba(255,255,255,.78);--line:rgba(31,109,181,.16);--acc:#1f6db5;--acc2:#19b5c9;--r:20px}
 *{box-sizing:border-box;margin:0}
 html{scroll-behavior:smooth;scroll-padding-top:76px}
-body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:linear-gradient(160deg,var(--bg),var(--bg2) 55%,#0d2a6b);background-attachment:fixed;line-height:1.65;overflow-x:hidden}
-.glow{position:fixed;border-radius:50%;filter:blur(90px);opacity:.35;pointer-events:none;z-index:0;animation:float 18s ease-in-out infinite}
-.g1{width:420px;height:420px;background:#2f6bff;top:-80px;left:-100px}
-.g2{width:360px;height:360px;background:#16c8b0;bottom:10%;right:-80px;animation-delay:-6s}
-.g3{width:300px;height:300px;background:#7a4bff;top:45%;left:35%;animation-delay:-11s;opacity:.22}
+body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:linear-gradient(160deg,#f8fbff,#e8f2ff 55%,#d6e8ff);background-attachment:fixed;line-height:1.65;overflow-x:hidden}
+.glow{position:fixed;border-radius:50%;filter:blur(90px);opacity:.45;pointer-events:none;z-index:0;animation:float 18s ease-in-out infinite}
+.g1{width:420px;height:420px;background:#6fb1ff;top:-80px;left:-100px}
+.g2{width:360px;height:360px;background:#7fe3ee;bottom:10%;right:-80px;animation-delay:-6s}
+.g3{width:300px;height:300px;background:#9bb8ff;top:45%;left:35%;animation-delay:-11s;opacity:.35}
 @keyframes float{50%{transform:translate(40px,-50px) scale(1.12)}}
 #bar{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--acc),var(--acc2));z-index:100}
-nav{position:fixed;top:0;left:0;right:0;z-index:90;display:flex;justify-content:space-between;align-items:center;padding:.8rem clamp(1rem,4vw,3rem);background:rgba(5,11,31,.62);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
-nav b{letter-spacing:.04em}
+nav{position:fixed;top:0;left:0;right:0;z-index:90;display:flex;justify-content:space-between;align-items:center;padding:.8rem clamp(1rem,4vw,3rem);background:rgba(255,255,255,.72);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+nav b{letter-spacing:.04em;color:var(--acc)}
 nav ul{display:flex;gap:1.4rem;list-style:none;padding:0}
 nav a{color:var(--mut);text-decoration:none;font-size:.95rem;transition:.2s}
-nav a:hover{color:#fff}
+nav a:hover{color:var(--acc)}
 main,footer{position:relative;z-index:1}
 section{padding:clamp(3.5rem,8vw,6rem) clamp(1rem,5vw,3rem);max-width:1120px;margin:auto}
 .hero{min-height:88vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding-top:7rem}
-.logo{width:92px;height:92px;border-radius:24px;display:grid;place-items:center;font-weight:800;font-size:1.6rem;background:linear-gradient(135deg,var(--acc),#2f6bff);box-shadow:0 12px 40px rgba(47,107,255,.5);margin-bottom:1.4rem}
-.eyebrow{color:var(--acc2);font-size:.85rem;letter-spacing:.18em;text-transform:uppercase}
-h1{font-size:clamp(2.2rem,6vw,4.3rem);line-height:1.08;margin:.6rem 0 1rem;background:linear-gradient(90deg,#fff,#a9c8ff);-webkit-background-clip:text;background-clip:text;color:transparent}
+.logo{background:#fff;border-radius:28px;padding:clamp(1.2rem,3vw,2rem) clamp(1.5rem,4vw,3rem);box-shadow:0 25px 70px rgba(31,109,181,.25),0 0 0 1px var(--line);margin-bottom:2rem;animation:pop 1s cubic-bezier(.2,.8,.2,1) both,bob 6s ease-in-out 1s infinite}.logo img{display:block;width:min(460px,78vw);height:auto}@keyframes pop{from{opacity:0;transform:translateY(24px) scale(.94)}}@keyframes bob{50%{transform:translateY(-8px)}}
+.eyebrow{color:var(--acc);font-size:.85rem;letter-spacing:.18em;text-transform:uppercase}
+h1{font-size:clamp(2.2rem,6vw,4.3rem);line-height:1.08;margin:.6rem 0 1rem;background:linear-gradient(90deg,#0f2747,#1f6db5 70%,#19b5c9);-webkit-background-clip:text;background-clip:text;color:transparent}
 h2{font-size:clamp(1.7rem,4vw,2.5rem);margin-bottom:.8rem}
 .lead{color:var(--mut);max-width:680px;font-size:1.1rem}
 .meta{margin-top:1.6rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:center}
-.chip{padding:.4rem .9rem;border:1px solid var(--line);border-radius:99px;background:var(--card);font-size:.9rem;color:var(--mut)}
+.chip{padding:.4rem .9rem;border:1px solid var(--line);border-radius:99px;background:#fff;font-size:.9rem;color:var(--mut)}
 .stats{display:flex;gap:2.5rem;margin-top:2.4rem;flex-wrap:wrap;justify-content:center}
-.stats div{text-align:center}.stats strong{display:block;font-size:2.2rem;color:#fff}.stats span{color:var(--mut);font-size:.85rem}
-.btn{display:inline-block;margin-top:2rem;padding:.85rem 1.6rem;border-radius:99px;background:linear-gradient(90deg,var(--acc),#3b7bff);color:#fff;text-decoration:none;font-weight:600;box-shadow:0 10px 30px rgba(59,123,255,.4);transition:.25s}
+.stats div{text-align:center}.stats strong{display:block;font-size:2.2rem;color:var(--acc)}.stats span{color:var(--mut);font-size:.85rem}
+.btn{display:inline-block;margin-top:2rem;padding:.85rem 1.6rem;border-radius:99px;background:linear-gradient(90deg,#1f6db5,#19b5c9);color:#fff;text-decoration:none;font-weight:600;box-shadow:0 10px 30px rgba(31,109,181,.35);transition:.25s}
 .btn:hover{transform:translateY(-3px)}
-.video-wrap{border-radius:var(--r);overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px rgba(0,0,0,.5);background:#000;margin-top:1.5rem}
+.video-wrap{border-radius:var(--r);overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 70px rgba(31,109,181,.28);background:#000;margin-top:1.5rem}
 video{display:block;width:100%;aspect-ratio:16/9;background:#000}
-.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:1.6rem;backdrop-filter:blur(10px);transition:transform .3s,border-color .3s,box-shadow .3s}
-.card:hover{transform:translateY(-6px);border-color:var(--c,var(--acc));box-shadow:0 18px 50px rgba(0,0,0,.35)}
+.card{box-shadow:0 6px 24px rgba(31,109,181,.08);background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:1.6rem;backdrop-filter:blur(10px);transition:transform .3s,border-color .3s,box-shadow .3s}
+.card:hover{transform:translateY(-6px);border-color:var(--c,var(--acc));box-shadow:0 18px 44px rgba(31,109,181,.22)}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:1.2rem;margin-top:2rem}
 .two{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.2rem;margin-top:1.6rem}
 .dis{cursor:pointer;text-align:left;font:inherit;color:inherit;border-top:4px solid var(--c)}
 .dis .dot{width:42px;height:42px;border-radius:12px;background:var(--c);display:grid;place-items:center;font-size:1.3rem;margin-bottom:.9rem}
 .dis h3{margin-bottom:.3rem}.dis p{color:var(--mut);font-size:.9rem}
-.tag{display:inline-block;margin-top:.8rem;font-size:.75rem;padding:.2rem .6rem;border-radius:99px;background:rgba(255,255,255,.08);color:var(--mut)}
+.tag{display:inline-block;margin-top:.8rem;font-size:.75rem;padding:.2rem .6rem;border-radius:99px;background:rgba(31,109,181,.09);color:var(--mut)}
 .levels{display:grid;grid-template-columns:1fr 1fr;gap:1.2rem;margin-top:1.6rem}
-.lv h3{color:var(--acc2);margin-bottom:.5rem}.lv ul{padding-left:1.1rem;color:var(--mut)}
+.lv h3{color:var(--acc);margin-bottom:.5rem}.lv ul{padding-left:1.1rem;color:var(--mut)}
 .step{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:.6rem}
-.step span{padding:.3rem .7rem;border-radius:10px;background:rgba(90,162,255,.15);font-size:.85rem}
-dialog{border:1px solid var(--line);border-radius:var(--r);background:#0a1a4a;color:var(--ink);width:min(680px,92vw);padding:0;overflow:hidden}
-dialog::backdrop{background:rgba(2,6,20,.75);backdrop-filter:blur(4px)}
-.dh{padding:1.6rem;background:var(--c)}
+.step span{padding:.3rem .7rem;border-radius:10px;background:rgba(31,109,181,.1);color:var(--acc);font-size:.85rem}
+dialog{border:1px solid var(--line);border-radius:var(--r);background:#fff;color:var(--ink);width:min(680px,92vw);padding:0;overflow:hidden}
+dialog::backdrop{background:rgba(15,39,71,.55);backdrop-filter:blur(4px)}
+.dh{padding:1.6rem;background:var(--c);color:#fff}
 .db{padding:1.6rem}
 .db li{margin:.4rem 0 .4rem 1.1rem;color:var(--mut)}
 .x{float:right;background:rgba(0,0,0,.25);border:0;color:#fff;width:34px;height:34px;border-radius:50%;cursor:pointer;font-size:1rem}
 .nav2{display:flex;justify-content:space-between;padding:0 1.6rem 1.6rem}
-.nav2 button{background:var(--card);border:1px solid var(--line);color:#fff;padding:.6rem 1rem;border-radius:99px;cursor:pointer;font:inherit}
+.nav2 button{background:#fff;color:var(--ink);border:1px solid var(--line);padding:.6rem 1rem;border-radius:99px;cursor:pointer;font:inherit}
 .nav2 button:hover{border-color:var(--acc)}
 .ref{color:var(--mut);padding-left:2rem;text-indent:-2rem;margin:.7rem 0}
 footer{text-align:center;padding:2.5rem 1rem;color:var(--mut);font-size:.85rem;border-top:1px solid var(--line)}
@@ -64,7 +64,41 @@ footer{text-align:center;padding:2.5rem 1rem;color:var(--mut);font-size:.85rem;b
 .rv.in{opacity:1;transform:none}
 @media(max-width:720px){nav ul{gap:.8rem}nav ul a{font-size:.8rem}nav b{display:none}.levels{grid-template-columns:1fr}.hero{min-height:auto}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.rv{opacity:1;transform:none}}
-</style>
+
+.cover{height:150px;margin:-1.6rem -1.6rem 1rem;border-radius:var(--r) var(--r) 0 0;overflow:hidden;background:#eef4ff}
+.cover img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.dis:hover .cover img{transform:scale(1.07)}
+.dis{overflow:hidden}
+dialog.big{width:min(980px,94vw);max-height:92vh;overflow:auto;padding:0}
+.dh{position:sticky;top:0;z-index:2;padding:1.4rem 1.6rem}
+.dh h2{margin:0}
+.fr{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:.9rem;margin-bottom:1.6rem}
+.fr div{background:rgba(31,109,181,.06);border:1px solid var(--line);border-radius:14px;padding:1rem}
+.fr b{display:block;color:var(--acc);font-size:.75rem;letter-spacing:.1em;text-transform:uppercase;margin-bottom:.3rem}
+.fr span{font-size:.93rem}
+.db h3{margin:1.6rem 0 .5rem;color:var(--ink)}
+.db p{color:var(--mut)}
+.db ul{padding-left:0}
+.db li{list-style:none;margin:.4rem 0;padding-left:1.2rem;position:relative;color:var(--mut)}
+.db li:before{content:"";position:absolute;left:0;top:.65em;width:7px;height:7px;border-radius:50%;background:var(--c)}
+.gal{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1rem;margin-top:.8rem}
+.gal figure{margin:0;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#fff;cursor:zoom-in;transition:.25s}
+.gal figure:hover{transform:translateY(-4px);box-shadow:0 14px 34px rgba(31,109,181,.2)}
+.gal img{display:block;width:100%;height:auto}
+.gal figcaption{padding:.6rem .8rem;font-size:.85rem;color:var(--mut)}
+.det{border:1px solid var(--line);border-radius:14px;margin:.6rem 0;background:#fff}
+.det summary{cursor:pointer;padding:.8rem 1rem;font-weight:600;color:var(--ink)}
+.det ul{padding:0 1rem 1rem}
+.lib{display:flex;flex-wrap:wrap;gap:1rem;align-items:center;justify-content:space-between;border:1px solid var(--line);border-radius:14px;padding:1rem;background:#fff}
+.lib p{margin:0;flex:1 1 260px}
+.lib a{display:inline-block;padding:.5rem 1rem;border-radius:99px;font-size:.88rem;text-decoration:none;border:1px solid var(--acc);color:var(--acc);margin-left:.4rem}
+.lib a.f{background:var(--acc);color:#fff}
+.note{background:#fff7e6;border:1px solid #f3d38a;color:#7a5200;border-radius:12px;padding:.8rem 1rem;font-size:.9rem;margin-top:1rem}
+.refs{font-size:.92rem}
+#lb{border:0;background:transparent;width:96vw;max-width:96vw;max-height:96vh;padding:0;overflow:visible}
+#lb img{display:block;max-width:96vw;max-height:90vh;margin:auto;border-radius:12px;background:#fff}
+#lb p{color:#fff;text-align:center;margin-top:.6rem}
+.mem{color:var(--ink);font-weight:600;border-color:rgba(31,109,181,.35);box-shadow:0 4px 14px rgba(31,109,181,.1)}</style>
 </head>
 <body>
 <div id="bar"></div>
@@ -85,17 +119,24 @@ footer{text-align:center;padding:2.5rem 1rem;color:var(--mut);font-size:.85rem;b
 <main>
   <!-- PORTADA -->
   <section id="inicio" class="hero">
-    <div class="logo">UIP</div>
-    <p class="eyebrow">Universidad Interamericana de Panamá · [Facultad] · [Escuela]</p>
+    <div class="logo"><img src="media/logo.png" alt="Universidad Interamericana de Panamá · Laureate International Universities" width="565" height="141"></div>
+    <p class="eyebrow">[Facultad] · [Escuela]</p>
     <h1>Historia natural de la enfermedad</h1>
     <p class="lead">Un recorrido educativo por enfermedades transmisibles: cómo se originan, cómo avanzan y, sobre todo, cómo podemos prevenirlas.</p>
     <div class="meta">
       <span class="chip">Materia: [Nombre de la materia]</span>
-      <span class="chip">Docente: [Nombre del docente]</span>
-      <span class="chip">Integrantes: [Nombres]</span>
+      <span class="chip">Docente: Roberto Guevara Isael</span>
+    </div>
+    <p class="eyebrow" style="margin-top:1.8rem">Integrantes</p>
+    <div class="meta" style="margin-top:.6rem">
+      <span class="chip mem">Seidy Sánchez</span>
+      <span class="chip mem">Viviana Caballero</span>
+      <span class="chip mem">Lisseth Guainora</span>
+      <span class="chip mem">Yulisneika López</span>
+      <span class="chip mem">Johanna Gonzalez</span>
     </div>
     <div class="stats">
-      <div><strong data-n="7">0</strong><span>Enfermedades</span></div>
+      <div><strong data-n="8">0</strong><span>Enfermedades</span></div>
       <div><strong data-n="1">0</strong><span>Video narrado</span></div>
       <div><strong data-n="2">0</strong><span>Niveles de Leavell y Clark</span></div>
     </div>
@@ -146,54 +187,56 @@ footer{text-align:center;padding:2.5rem 1rem;color:var(--mut);font-size:.85rem;b
   <section id="enfermedades" class="rv">
     <p class="eyebrow">Explora</p>
     <h2>Enfermedades</h2>
-    <p class="lead">Selecciona una tarjeta para ver su ficha. El contenido detallado se completará enfermedad por enfermedad.</p>
+    <p class="lead">Selecciona una tarjeta para ver su ficha. Cada ficha reúne introducción, esquemas (tríada, cadena e historia natural), documento original y referencias.</p>
     <div class="grid" id="grid"></div>
   </section>
 
   <section id="referencias" class="rv">
     <p class="eyebrow">Fuentes</p>
     <h2>Referencias</h2>
-    <p class="ref">[Agrega aquí las referencias en formato APA 7.ª edición.]</p>
+    <div id="refs" class="refs"></div>
   </section>
 </main>
 
 <footer>© 2026 · Proyecto académico · Universidad Interamericana de Panamá</footer>
 
-<dialog id="dlg">
-  <div class="dh" id="dh"><button class="x" id="cl" aria-label="Cerrar">✕</button><p class="eyebrow" style="color:#fff;opacity:.8">Ficha</p><h2 id="dt"></h2><p id="dr" style="opacity:.85"></p></div>
-  <div class="db">
-    <ul>
-      <li>Ficha rápida: agente, transmisión, tratamiento y dato clave</li>
-      <li>Lo esencial: ¿qué es?, causas, transmisión, síntomas y prevención</li>
-      <li>Historia natural (ampliable)</li>
-      <li>Biblioteca de documentos, videos y flyers</li>
-    </ul>
-    <p class="tag">Contenido pendiente de cargar</p>
-  </div>
+<dialog id="dlg" class="big">
+  <div class="dh" id="dh"><button class="x" id="cl" aria-label="Cerrar">✕</button><p class="eyebrow" style="color:#fff;opacity:.85">Ficha de enfermedad</p><h2 id="dt"></h2><p id="dr" style="opacity:.9"></p></div>
+  <div class="db" id="db"></div>
   <div class="nav2"><button id="pv">← Anterior</button><button id="nx">Siguiente →</button></div>
 </dialog>
+<dialog id="lb"><img id="lbi" alt=""><p id="lbc"></p></dialog>
 
 <script>
-const D=[
- {n:"Malaria",c:"#e5484d",i:"🦟",d:"Parásito Plasmodium transmitido por mosquitos."},
- {n:"Tuberculosis",c:"#3b82f6",i:"🫁",d:"Infección bacteriana que afecta principalmente los pulmones."},
- {n:"Tosferina",c:"#f59e0b",i:"😮‍💨",d:"Infección respiratoria muy contagiosa, prevenible con vacuna."},
- {n:"Parotiditis",c:"#a855f7",i:"🤧",d:"Infección viral que inflama las glándulas salivales."},
- {n:"Sífilis congénita",c:"#ec4899",i:"👶",d:"Transmisión de la madre al bebé durante el embarazo."},
- {n:"Geohelmintiasis",c:"#22c55e",i:"🪱",d:"Parasitosis intestinal por helmintos transmitidos por el suelo."},
- {n:"Toxoplasmosis",c:"#14b8a6",i:"🐈",d:"Infección por Toxoplasma gondii, ligada a alimentos y heces de gato."}
-];
-const g=document.getElementById('grid'),dlg=document.getElementById('dlg');let cur=0;
+const D=[{"id": "malaria", "n": "Malaria", "c": "#e5484d", "i": "🦟", "d": "Parásito Plasmodium transmitido por mosquitos Anopheles.", "ag": "Parásitos del género Plasmodium (P. falciparum, P. vivax, P. malariae, P. ovale y P. knowlesi).", "tr": "Picadura de la hembra infectada del mosquito Anopheles. No se transmite por contacto casual entre personas.", "pv": "Evitar las picaduras de mosquitos y eliminar sus criaderos.", "intro": "La malaria es una enfermedad infecciosa frecuente en regiones tropicales. Se transmite por la picadura de mosquitos infectados y puede causar complicaciones graves si no se trata a tiempo.", "con": "La malaria o paludismo es una enfermedad parasitaria causada por el género Plasmodium, transmitida por la picadura del mosquito hembra Anopheles infectado.", "fin": "La malaria es una enfermedad que requiere diagnóstico y tratamiento oportunos. Su prevención depende de evitar las picaduras de mosquitos y eliminar sus criaderos para proteger la salud de la población.", "cover": "tri", "imgs": [["tri", "Tríada epidemiológica"], ["cad", "Cadena epidemiológica"], ["hist", "Infografía: tríada, historia natural y niveles de prevención"]], "doc": ["malaria.docx", "Documento de trabajo (Word): introducción, concepto, tríada, cadena e historia natural.", false]}, {"id": "tuberculosis", "n": "Tuberculosis", "c": "#6d5bd0", "i": "🫁", "d": "Infección bacteriana que afecta principalmente los pulmones.", "ag": "Mycobacterium tuberculosis, bacteria ácido-resistente.", "tr": "Por el aire: inhalación de gotas respiratorias que se expulsan al toser, estornudar o hablar.", "pv": "Vacunación BCG, ventilación adecuada, uso de mascarilla y diagnóstico y tratamiento a tiempo.", "intro": "La tuberculosis es una enfermedad infecciosa que representa un problema importante de salud pública. Afecta principalmente los pulmones y puede transmitirse de una persona a otra por el aire. Es importante conocer sus síntomas, formas de prevención, diagnóstico y tratamiento para evitar su propagación.", "con": "La tuberculosis es una enfermedad infecciosa causada por la bacteria Mycobacterium tuberculosis, que afecta principalmente los pulmones y se transmite por el aire. Sus síntomas principales son tos persistente, fiebre, pérdida de peso y cansancio.", "fin": "", "cover": "cover", "imgs": [["cad", "Cadena epidemiológica"], ["hist", "Historia natural de la enfermedad (incluye tríada y niveles de prevención)"], ["cover", "Ilustración: la bacteria en los pulmones"], ["cover2", "Ilustración: síntomas respiratorios"]], "doc": ["tuberculosis.pdf", "Documento en PDF: introducción, concepto, cadena e historia natural.", true], "ref": "Croix, M. (2026, 12 mayo). Tuberculosis. Manual MSD Versión Para Profesionales. https://www.msdmanuals.com/es/professional/enfermedades-infecciosas/micobacterias/tuberculosis"}, {"id": "tosferina", "n": "Tosferina", "c": "#d9488f", "i": "😮‍💨", "d": "Infección respiratoria muy contagiosa, prevenible con vacuna.", "ag": "Bordetella pertussis, bacteria gramnegativa que produce toxinas.", "tr": "Gotitas respiratorias de una persona infectada, al toser, estornudar o hablar.", "pv": "Vacunación (DPT o pentavalente) y refuerzos, higiene de manos y cubrirse al toser.", "intro": "La tosferina es una enfermedad infecciosa y contagiosa del sistema respiratorio, causada por una bacteria llamada Bordetella pertussis. Se caracteriza por provocar ataques intensos de tos que pueden dificultar la respiración, especialmente en los bebés y niños pequeños. Se transmite principalmente a través de las gotitas respiratorias de una persona infectada.", "con": "", "fin": "La tosferina es una enfermedad que puede ser peligrosa, especialmente para los bebés, por lo que es importante prevenirla mediante la vacunación y mantener buenos hábitos de higiene. Además, detectarla y tratarla a tiempo ayuda a evitar complicaciones y reducir su transmisión.", "cover": "cover", "imgs": [["tri", "Tríada epidemiológica"], ["res", "Ficha resumen: qué es, agente, síntomas, puertas de entrada y salida, prevención"], ["hist", "Historia natural y niveles de prevención"]], "doc": ["tosferina.pdf", "Documento en PDF: introducción, tríada, ficha resumen, historia natural y conclusión.", true]}, {"id": "parotiditis", "n": "Parotiditis", "c": "#f08a24", "i": "🤧", "d": "Infección viral que inflama las glándulas salivales (paperas).", "ag": "Virus de la parotiditis (familia Paramyxoviridae).", "tr": "Saliva y gotas respiratorias de una persona infectada; transmisión aérea y contacto directo.", "pv": "Vacunación SRP (sarampión, rubéola y parotiditis), higiene respiratoria y aislamiento de casos.", "intro": "La parotiditis, también conocida como paperas, es una enfermedad viral contagiosa que afecta principalmente a las glándulas salivales, especialmente las parótidas, ubicadas cerca de los oídos. Se transmite a través de la saliva y las gotas respiratorias de una persona infectada. Sus síntomas más comunes son la inflamación de las mejillas, fiebre, dolor de cabeza y dificultad para masticar.", "con": "", "fin": "La parotiditis es una enfermedad viral que puede causar molestias y algunas complicaciones si no se previene adecuadamente. Por eso, es importante mantener una buena higiene, evitar el contacto con personas infectadas y cumplir con la vacunación para proteger nuestra salud y prevenir su propagación.", "cover": "cover", "imgs": [["tri", "Tríada epidemiológica"], ["cad", "Cadena epidemiológica"], ["hist", "Historia natural de la enfermedad"]], "extra": [["Tríada epidemiológica", ["Agente: virus de la parotiditis (Paramyxoviridae)", "Huésped susceptible: personas no vacunadas; niños, adolescentes y adultos jóvenes sin inmunidad", "Ambiente: lugares cerrados, hacinamiento y contacto directo con gotitas de saliva"]], ["Cadena epidemiológica", ["Reservorio: el ser humano (único reservorio)", "Puerta de salida: vía respiratoria (secreciones nasales y saliva)", "Vía de transmisión: aérea (gotitas) y contacto directo", "Puerta de entrada: vía respiratoria (inhalación)"]], ["Periodo patogénico", ["Multiplicación viral en vías respiratorias superiores y diseminación sistémica (viremia)", "Síntomas inespecíficos: fiebre, malestar general, dolor de cabeza", "Síntoma específico: inflamación dolorosa de las parótidas (una o ambas) y dificultad para masticar", "Complicaciones: orquitis, ooforitis, meningitis aséptica, pancreatitis y, rara vez, sordera", "Desenlace: recuperación total en la mayoría de los casos"]], ["Niveles de prevención", ["Primaria: vacunación SRP, higiene respiratoria, aislamiento de casos", "Secundaria: diagnóstico clínico temprano, reposo, hidratación, analgésicos y vigilancia de complicaciones", "Terciaria: manejo de secuelas (por ejemplo, apoyo ante la sordera) y rehabilitación si es necesario"]]], "doc": ["parotiditis.pdf", "Documento en PDF: introducción, tríada, cadena, historia natural y conclusión.", true]}, {"id": "sifilis", "n": "Sífilis congénita", "c": "#0ea5a4", "i": "👶", "d": "Infección que pasa de la madre al bebé durante el embarazo o el parto.", "ag": "Treponema pallidum, bacteria espiroqueta gramnegativa que no se cultiva fácilmente.", "tr": "Vertical: a través de la placenta durante el embarazo; también por contacto con lesiones genitales durante el parto.", "pv": "Control prenatal, diagnóstico temprano y tratamiento oportuno de la madre y del recién nacido.", "intro": "La sífilis congénita es una enfermedad infecciosa que se transmite de la madre al hijo durante el embarazo o el parto. Es una enfermedad prevenible mediante el control prenatal, el diagnóstico temprano y el tratamiento oportuno. En este trabajo se abordará su tríada epidemiológica, cadena de transmisión, historia natural y niveles de prevención.", "con": "", "fin": "La sífilis congénita representa un problema de salud que puede prevenirse mediante la detección temprana y el tratamiento adecuado de la madre y el recién nacido. El control prenatal y la educación en salud son fundamentales para evitar la transmisión y reducir las complicaciones. Por ello, es importante promover la prevención y el acceso oportuno a los servicios de salud.", "cover": "cover", "imgs": [["tri", "Tríada epidemiológica"], ["cad", "Cadena epidemiológica"], ["hist", "Historia natural (modelo de Leavell y Clark) y niveles de prevención"]], "doc": ["sifilis-congenita.pdf", "Documento en PDF: introducción, tríada, cadena, historia natural y conclusión.", true]}, {"id": "geohelmintiasis", "n": "Geohelmintiasis", "c": "#65a30d", "i": "🪱", "d": "Parasitosis intestinal por gusanos transmitidos por el suelo.", "ag": "Helmintos: Ascaris lumbricoides, Trichuris trichiura y anquilostomas (Ancylostoma duodenale y Necator americanus).", "tr": "Contacto con suelo, alimentos o agua contaminados; también caminar descalzo en lugares contaminados.", "pv": "Higiene, agua potable, saneamiento adecuado, uso de calzado y educación sanitaria.", "intro": "La geohelmintiasis es una infección parasitaria causada por gusanos intestinales que se transmiten principalmente por el contacto con suelos contaminados, alimentos o agua no segura y por caminar descalzo en lugares contaminados. Afecta especialmente a comunidades con malas condiciones sanitarias y puede provocar anemia, desnutrición, dolor abdominal y diarrea. Por ello, es importante estudiar la tríada epidemiológica, la cadena epidemiológica y la historia natural de la enfermedad para comprender su transmisión, desarrollo y prevención. Desde enfermería, se promueven hábitos de higiene, educación sanitaria y medidas de prevención para proteger la salud de la población.", "con": "La geohelmintiasis es una infección intestinal causada por gusanos parásitos que se transmiten mediante el contacto con suelos, alimentos o agua contaminados. Afecta principalmente el sistema digestivo y puede provocar diarrea, dolor abdominal, anemia y desnutrición. Se previene mediante la higiene, el consumo de agua potable y el saneamiento adecuado.", "fin": "", "cover": "cad", "imgs": [["cad", "Cadena epidemiológica"], ["hist", "Historia natural, tríada y niveles de prevención"]], "doc": ["geohelmintiasis.docx", "Documento de trabajo (Word): introducción, concepto, cadena e historia natural.", false], "ref": "World Health Organization: WHO. (2023, 18 enero). Geohelmintiasis. https://www.who.int/es/news-room/fact-sheets/detail/soil-transmitted-helminth-infections"}, {"id": "toxoplasmosis", "n": "Toxoplasmosis", "c": "#7c3aed", "i": "🐈", "d": "Infección por Toxoplasma gondii, ligada a alimentos y heces de gato.", "ag": "Toxoplasma gondii, parásito.", "tr": "Por vía oral: carne cruda o mal cocida, alimentos o agua contaminados y contacto con heces de gatos infectados.", "pv": "Cocinar bien las carnes, lavar frutas y verduras, lavarse las manos y evitar el contacto con heces de gato.", "intro": "La toxoplasmosis es una enfermedad infecciosa causada por un parásito llamado Toxoplasma gondii. Esta infección puede afectar tanto a los seres humanos como a los animales. Su transmisión ocurre principalmente por consumir carnes crudas o mal cocidas, alimentos o agua contaminados, y por el contacto con heces de gatos infectados. Generalmente, puede no presentar síntomas, pero representa un mayor riesgo para las mujeres embarazadas y las personas con defensas bajas, ya que puede ocasionar complicaciones graves. Por eso, es importante conocer sus formas de transmisión y aplicar medidas de prevención.", "con": "", "fin": "La toxoplasmosis es una enfermedad que puede prevenirse mediante hábitos adecuados de higiene y alimentación. Es importante lavar bien las frutas y verduras, cocinar correctamente las carnes, lavarse las manos y evitar el contacto directo con heces de gatos. Desde el área de enfermería, es fundamental orientar a la población, especialmente a las mujeres embarazadas, sobre la prevención, detección y tratamiento oportuno de esta infección para proteger la salud de las personas y evitar complicaciones.", "cover": "tri", "imgs": [["tri", "Tríada epidemiológica"], ["cad", "Cadena epidemiológica"], ["hist", "Historia natural de la toxoplasmosis"]], "doc": ["toxoplasmosis.docx", "Documento de trabajo (Word): introducción, tríada, cadena, historia natural y conclusión.", false]}, {"id": "chagas", "n": "Enfermedad de Chagas", "c": "#b45309", "i": "🪲", "d": "Infección por Trypanosoma cruzi transmitida por chinches.", "ag": "Trypanosoma cruzi, parásito protozoario.", "tr": "Principalmente por contacto con las heces del insecto infectado (chinche besucona); también de madre a hijo, por transfusiones o trasplantes y por alimentos contaminados.", "pv": "Control del insecto transmisor, higiene y detección temprana.", "intro": "La enfermedad de Chagas es una infección causada por el parásito Trypanosoma cruzi, que se transmite principalmente por un insecto conocido como chinche besucona. Esta enfermedad puede afectar el corazón y el sistema digestivo, por lo que es importante conocer sus formas de transmisión y prevención.", "con": "", "fin": "La enfermedad de Chagas puede prevenirse mediante el control del insecto transmisor, la higiene y la detección temprana, evitando así complicaciones en la salud.", "cover": "cover", "imgs": [["intro", "Agente, vector y transmisión"], ["tri", "Tríada epidemiológica"], ["cad", "Cadena epidemiológica"], ["fases", "Fases y complicaciones"]], "pend": "El esquema de historia natural que venía en el PDF corresponde a otra enfermedad (habla de Streptococcus pyogenes y fiebre reumática), por eso no se incluyó. Falta el esquema de Chagas.", "doc": ["chagas.pdf", "Documento en PDF: introducción, agente y transmisión, cadena, tríada, fases y complicaciones.", true]}];
+const IMG=(d,k)=>`media/img/${d.id}/${k}.jpg`;
+const esc=t=>t.replace(/&/g,'&amp;').replace(/</g,'&lt;');
+const g=document.getElementById('grid'),dlg=document.getElementById('dlg'),lb=document.getElementById('lb');let cur=0;
 D.forEach((e,k)=>{const b=document.createElement('button');b.className='card dis';b.style.setProperty('--c',e.c);
- b.innerHTML=`<div class="dot">${e.i}</div><h3>${e.n}</h3><p>${e.d}</p><span class="tag">Responsable: [integrante]</span>`;
+ b.innerHTML=`<div class="cover"><img loading="lazy" src="${IMG(e,e.cover)}" alt=""></div><h3>${e.i} ${e.n}</h3><p>${e.d}</p><span class="tag">${e.imgs.length} esquemas · 1 documento</span>`;
  b.onclick=()=>open(k);g.appendChild(b)});
 function open(k){cur=(k+D.length)%D.length;const e=D[cur];dlg.style.setProperty('--c',e.c);
+ const dh=document.getElementById('dh');dh.style.background=e.c;
  document.getElementById('dt').textContent=e.n;document.getElementById('dr').textContent='Responsable: [integrante]';
- if(!dlg.open)dlg.showModal()}
+ let h=`<div class="fr"><div><b>Agente</b><span>${esc(e.ag)}</span></div><div><b>Transmisión</b><span>${esc(e.tr)}</span></div><div><b>Prevención clave</b><span>${esc(e.pv)}</span></div></div>`;
+ h+=`<h3>Lo esencial</h3><p>${esc(e.intro)}</p>`;
+ if(e.con)h+=`<p><b style="color:var(--ink)">Concepto.</b> ${esc(e.con)}</p>`;
+ if(e.extra)e.extra.forEach(x=>{h+=`<details class="det"><summary>${x[0]}</summary><ul>${x[1].map(i=>`<li>${esc(i)}</li>`).join('')}</ul></details>`});
+ h+=`<h3>Esquemas</h3><p>Toca una imagen para ampliarla.</p><div class="gal">${e.imgs.map(i=>`<figure data-s="${IMG(e,i[0])}" data-c="${esc(i[1])}"><img loading="lazy" src="${IMG(e,i[0])}" alt="${esc(i[1])}"><figcaption>${esc(i[1])}</figcaption></figure>`).join('')}</div>`;
+ if(e.pend)h+=`<div class="note"><b>Pendiente:</b> ${esc(e.pend)}</div>`;
+ if(e.fin)h+=`<h3>Conclusión</h3><p>${esc(e.fin)}</p>`;
+ const d=e.doc;h+=`<h3>Biblioteca</h3><div class="lib"><p><b style="color:var(--ink)">${d[0].split('.').pop().toUpperCase()}</b> · ${esc(d[1])}</p><div>${d[2]?`<a href="media/docs/${d[0]}" target="_blank" rel="noopener">Leer aquí</a>`:''}<a class="f" href="media/docs/${d[0]}" download>Descargar</a></div></div>`;
+ if(e.ref)h+=`<h3>Referencia</h3><p class="ref">${esc(e.ref)}</p>`;
+ const db=document.getElementById('db');db.innerHTML=h;db.style.setProperty('--c',e.c);
+ db.querySelectorAll('figure').forEach(f=>f.onclick=()=>{document.getElementById('lbi').src=f.dataset.s;document.getElementById('lbc').textContent=f.dataset.c;lb.showModal()});
+ dlg.scrollTop=0;if(!dlg.open)dlg.showModal()}
+lb.addEventListener('click',()=>lb.close());
 document.getElementById('cl').onclick=()=>dlg.close();
 document.getElementById('pv').onclick=()=>open(cur-1);
 document.getElementById('nx').onclick=()=>open(cur+1);
 dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close()});
+// referencias
+document.getElementById('refs').innerHTML=D.filter(e=>e.ref).map(e=>`<p class="ref"><b>${e.n}.</b> ${esc(e.ref)}</p>`).join('')+`<p class="note">Faltan las referencias de: ${D.filter(e=>!e.ref).map(e=>e.n).join(', ')}.</p>`;
 // progreso
 const bar=document.getElementById('bar');
 addEventListener('scroll',()=>{const h=document.documentElement;bar.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%'},{passive:true});
@@ -202,7 +245,7 @@ const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.targ
 document.querySelectorAll('.rv').forEach(el=>io.observe(el));
 const reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;
 document.querySelectorAll('[data-n]').forEach(el=>{const t=+el.dataset.n;if(reduce){el.textContent=t;return}
- let v=0;const s=setInterval(()=>{v++;el.textContent=v;if(v>=t)clearInterval(s)},1000/ (t+1)*0.9)});
+ let v=0;const s=setInterval(()=>{v++;el.textContent=v;if(v>=t)clearInterval(s)},900/(t+1))});
 </script>
 </body>
 </html>
