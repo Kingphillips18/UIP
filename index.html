@@ -155,7 +155,7 @@ body{-webkit-tap-highlight-color:transparent}
     <h1>Historia natural de la enfermedad</h1>
     <p class="lead">Un recorrido educativo por enfermedades transmisibles: cómo se originan, cómo avanzan y, sobre todo, cómo podemos prevenirlas.</p>
     <div class="meta">
-      <span class="chip">Materia: [Nombre de la materia]</span>
+      <span class="chip">Materia: Epidemiología</span>
       <span class="chip">Docente: Roberto Guevara Isael</span>
     </div>
     <p class="eyebrow" style="margin-top:1.8rem">Integrantes</p>
@@ -259,7 +259,7 @@ function openP(k){k=(k+D.length)%D.length;const e=D[k];
  h+=`<h3>Esquemas</h3><p>Toca una imagen para ampliarla o reducirla.</p><div class="gal">${e.imgs.map(i=>`<figure><img src="${IMG(e,i[0])}" alt="${esc(i[1])}"><figcaption>${esc(i[1])}</figcaption></figure>`).join('')}</div>`;
  if(e.pend)h+=`<div class="note"><b>Pendiente:</b> ${esc(e.pend)}</div>`;
  if(e.fin)h+=`<h3>Conclusión</h3><p>${esc(e.fin)}</p>`;
- const d=e.doc;h+=`<h3>Biblioteca</h3><div class="lib"><p><b style="color:var(--ink)">${d[0].split('.').pop().toUpperCase()}</b> · ${esc(d[1])}</p><div>${d[2]?`<a href="media/docs/${d[0]}" target="_blank" rel="noopener">Leer aquí</a>`:''}<a class="f" href="media/docs/${d[0]}" download>Descargar</a></div></div>`;
+ const d=e.doc;h+=`<h3>Biblioteca</h3><div class="lib"><p><b style="color:var(--ink)">${d[0].split('.').pop().toUpperCase()}</b> · ${esc(d[1])}</p><div>${d[2]?`<a href="${d[0]}" target="_blank" rel="noopener">Leer aquí</a>`:''}<a class="f" href="${d[0]}" download>Descargar</a></div></div>`;
  if(e.ref)h+=`<h3>Referencia</h3><p class="ref">${esc(e.ref)}</p>`;
  h+=`</div><div class="nav2"><button data-a="p">← Anterior</button><button data-a="n">Siguiente →</button></div>`;
  panel=document.createElement('div');panel.className='panel';panel.style.setProperty('--c',e.c);panel.innerHTML=h;
