@@ -22,7 +22,7 @@ nav ul{display:flex;gap:1.4rem;list-style:none;padding:0}
 nav a{color:var(--mut);text-decoration:none;font-size:.95rem;transition:.2s}
 nav a:hover{color:var(--acc)}
 main,footer{position:relative;z-index:1}
-section{padding:clamp(1.6rem,3.5vw,2.6rem) clamp(1rem,5vw,3rem);max-width:1120px;margin:auto}
+section{padding:clamp(.9rem,2vw,1.5rem) clamp(1rem,5vw,3rem);max-width:1120px;margin:auto}
 .hero{min-height:auto;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding-top:7rem}
 .logo{background:#fff;border-radius:28px;padding:clamp(1.2rem,3vw,2rem) clamp(1.5rem,4vw,3rem);box-shadow:0 25px 70px rgba(31,109,181,.25),0 0 0 1px var(--line);margin-bottom:2rem;animation:pop 1s cubic-bezier(.2,.8,.2,1) both,bob 6s ease-in-out 1s infinite}.logo img{display:block;width:min(460px,78vw);height:auto}@keyframes pop{from{opacity:0;transform:translateY(24px) scale(.94)}}@keyframes bob{50%{transform:translateY(-8px)}}
 .eyebrow{color:var(--acc);font-size:.85rem;letter-spacing:.18em;text-transform:uppercase}
@@ -114,7 +114,7 @@ body{-webkit-tap-highlight-color:transparent}
 @media(hover:none){.card:hover{transform:none;box-shadow:0 6px 24px rgba(31,109,181,.08)}.gal figure:hover{transform:none}}
 @media(max-width:900px){
  body{background-attachment:scroll}
- section{padding:1.6rem 1rem}
+ section{padding:1rem}
  .hero{padding-top:6rem;min-height:auto}
  nav{padding:.6rem .8rem}
  nav ul{overflow-x:auto;max-width:100%;gap:1.1rem;scrollbar-width:none;-webkit-overflow-scrolling:touch;white-space:nowrap}
@@ -129,7 +129,7 @@ body{-webkit-tap-highlight-color:transparent}
  .video-wrap{border-radius:14px}
 }
 @media(max-width:420px){h1{font-size:2.1rem}.logo{border-radius:20px}.lead{font-size:1rem}}
-</style>
+.hero{padding-bottom:.5rem}.btn{margin-top:1.4rem}.grid{margin-top:1.2rem}.stats{margin-top:1.6rem}.video-wrap{margin-top:1rem}.rv+.rv{margin-top:0}</style>
 </head>
 <body>
 <div id="bar"></div>
